@@ -13,7 +13,7 @@ img {
   font-weight: 900;
   display: flex;
   justify-content: center;
-  gap: 32px;
+  margin-bottom: 32px;
 }
 
 .container {
